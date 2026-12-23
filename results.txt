@@ -1,0 +1,6 @@
+H from 0 to 6 beta up to 169/500 q1 at most 75886644093/75909937000
+H from 6 to 7 beta up to 169/500 q1 at most 8094643531/8113787750
+H from 0 to 1/2 beta up to 171/500 q1 at most 9889699671/9893480200
+beta=1, H=91/8: q2<1, both deterministic one-step tests exceed 1
+Exact scalar identity samples: 360
+Numerical flux checks: 12 passed

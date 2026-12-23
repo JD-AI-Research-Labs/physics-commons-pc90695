@@ -1,0 +1,3 @@
+G2 spin pairs and directions: 115200
+Half-circle and trace integrals: 0.19689156 0.19689156 0.77950130 0.77950130
+B = 3.368222973, 5B = 16.841114863
